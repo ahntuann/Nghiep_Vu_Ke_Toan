@@ -99,7 +99,7 @@ export const questions = [
     id: 4,
     title: "4.1. Trả lãi trước (đầu kỳ)",
     correctDebit: ["388"],
-    correctCredit: ["1011", "1012"]
+    correctCredit: ["1011", "1311"]
   },
   {
     id: 5,
@@ -119,20 +119,20 @@ export const questions = [
     id: 7,
     title: "5.1. Rút gốc một phần từ tiền gửi không kỳ hạn",
     correctDebit: ["4231", "4211"],
-    correctCredit: ["1011", "1012"]
+    correctCredit: ["1011", "1311"]
   },
   {
     id: 8,
     title: "5.2. Trả lãi rút gốc một phần (lãi suất không kỳ hạn)",
     correctDebit: ["801"],
-    correctCredit: ["1011", "1012"]
+    correctCredit: ["1011", "1311"]
   },
   
   // 6. Gửi thêm
   {
     id: 9,
     title: "6.1. Gửi thêm vào sổ tiết kiệm không kỳ hạn",
-    correctDebit: ["1011", "1012"],
+    correctDebit: ["1011", "1311"],
     correctCredit: ["4231", "4211"]
   },
   
@@ -380,7 +380,7 @@ export const questions = [
   {
     id: 45,
     title: "13.3. Thu tiền bán tài sản đảm bảo",
-    correctDebit: ["1011", "1012"],
+    correctDebit: ["1011", "1311"],
     correctCredit: ["4591"]
   },
   {
@@ -407,7 +407,7 @@ export const questions = [
     id: 49,
     title: "14.3. Trả lại tiền thừa cho khách hàng sau phát mại",
     correctDebit: ["4591"],
-    correctCredit: ["1011"]
+    correctCredit: ["1011", "1311"]
   },
   
   // 15. Xử lý nợ bằng dự phòng chung và chi phí
